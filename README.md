@@ -21,8 +21,16 @@
 [![View HR Project](https://img.shields.io/badge/VIEW_PROJECT-FF2E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ambati4422/-HR-Analytics-Dashboard-Power-BI-Project)
 
 <img src="assets/toolset.svg" alt="The tools I reach for" width="100%" />
+
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,jupyter&theme=dark" alt="Tools icons" height="52" />
+
+![Power BI](https://img.shields.io/badge/Power_BI-FF2E63?style=for-the-badge&logo=powerbi&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-57122E?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-2E0817?style=for-the-badge&logo=tableau&logoColor=F2A7BB)
+![BigQuery](https://img.shields.io/badge/BigQuery-701A3D?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-C2184A?style=for-the-badge&logo=googlesheets&logoColor=white)
 <img src="assets/commit-heading.svg" alt="A year of building" width="100%" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ambati4422&bg_color=2E0817&color=F2A7BB&line=FF2E63&point=FFF5F7&area=true&area_color=701A3D&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity" width="100%" />
+<img src="assets/snake.svg" alt="Snake flow contribution activity" width="100%" />
 
 <img src="assets/stats.svg" alt="GitHub statistics" width="100%" />
 <img src="assets/languages.svg" alt="Most used languages and tools" width="100%" />
@@ -34,5 +42,6 @@
 [![Connect on LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-FF2E63?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ambati-jagan2002/)
 [![View Portfolio](https://img.shields.io/badge/VIEW_PORTFOLIO-57122E?style=for-the-badge&logo=netlify&logoColor=white)](https://bucolic-bavarois-e06cf7.netlify.app)
 [![Email](https://img.shields.io/badge/EMAIL-2E0817?style=for-the-badge&logo=gmail&logoColor=F2A7BB)](mailto:ambatijaganreddyj@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919032763795)
 
 </div>
