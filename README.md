@@ -10,7 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ambati-jagan2002/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ambatijaganreddyj@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-302b63?style=for-the-badge&logo=netlify&logoColor=36BCF7)](https://thriving-dragon-b028c4.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-302b63?style=for-the-badge&logo=netlify&logoColor=36BCF7)](https://bucolic-bavarois-e06cf7.netlify.app)
 ![Profile Views](https://komarev.com/ghpvc/?username=Ambati4422&label=Profile%20Views&color=7F00FF&style=for-the-badge)
 
 </div>
@@ -19,7 +19,9 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Data Analyst at iLogitek Business Solutions, Bengaluru**. I turn raw data into clean, reliable dashboards and reports that help teams make better, faster decisions.
+I'm a **Junior Data Analyst at iLogitek Business Solutions, Bengaluru**. I turn raw data into clean, reliable dashboards and reports that help teams make better, faster decisions.
+
+**150,000+ records analysed · 50+ dashboards built · 50+ data-quality issues resolved**
 
 | | |
 |---|---|
@@ -37,13 +39,16 @@ I'm a **Data Analyst at iLogitek Business Solutions, Bengaluru**. I turn raw dat
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
 </div>
+
+**Also:** Statistics · BRD & FRD Documentation · VS Code · Git & GitHub
 
 ---
 
@@ -66,25 +71,27 @@ I'm a **Data Analyst at iLogitek Business Solutions, Bengaluru**. I turn raw dat
 
 ## 🚀 Featured Projects
 
-| Project | Description | Tools | Link |
+| Project | What I found | Tools | Link |
 |---|---|---|---|
-| **Salesman Performance Dashboard** | Sales trends, target achievement, revenue, customer acquisition and regional performance | Excel | [View](https://github.com/Ambati4422/Salesman-performance-dashboard-excel-) |
-| **DAX Visualization in Power BI** | Sales performance dashboard with trends, targets and city-wise distribution | Power BI, DAX | [View](https://github.com/Ambati4422/Dax-visualization-in-power-bi) |
-| **Data Modeling in Power BI** | Star-schema data model with relationships built for reporting | Power BI | [View](https://github.com/Ambati4422/Data-modeling-in-powerbi) |
-| **Healthcare Data Analysis** | Cleaned and transformed healthcare data to find trends and improve data quality | Excel | [View](https://github.com/Ambati4422/Health-care-data-analyis) |
-| **Excel Functions Assignment** | SUM, COUNTIF, SUMIF, IF, LEFT, RIGHT, MID applied to real data | Excel | [View](https://github.com/Ambati4422/Excel-functions-Assignment-1) |
-| **Excel Data Cleaning** | Data cleaning and preparation workflow | Excel | [View](https://github.com/Ambati4422/ECXEL-ASSIG-DATA-CLEANING) |
+| **Retail Business Performance** | ₹11.37 Cr sales, 17.52% margin across 10,000 orders — margin collapses when discounts cross 20% | Excel, MySQL, Python, Power BI | [View](https://github.com/Ambati4422/Retail-Business-Performance-Analysis) |
+| **Airline Route Profitability** | Route-level revenue, cost and profitability across a 5-page Power BI dashboard | Power BI, DAX, Python | [View](https://github.com/Ambati4422/Airline-Route-Profitability-Analysis-Dashboard) |
+| **Airbnb Insights** | ~48,900 listings — Manhattan & Brooklyn dominate; entire homes command the highest prices | Power BI, DAX | [View](https://github.com/Ambati4422/Airbnb-Insights-By-Power-BI-Dashboard) |
+| **HR Analytics** | Attrition concentrated in early-career employees (age 26–35); income & satisfaction drive retention | Power BI, DAX | [View](https://github.com/Ambati4422/-HR-Analytics-Dashboard-Power-BI-Project) |
+| **Zepto SQL Data Analysis** | 15+ real business questions solved in MySQL with indexing and window functions | MySQL, SQL | [View](https://github.com/Ambati4422/Zepto-SQL-Data-Analysis-Project) |
 
-<details>
-<summary><b>📂 More case studies</b></summary>
-<br>
+---
 
-- 🇮🇳 **Digital India Performance Dashboard** (Excel, Power BI, DAX): KPI tracking on internet usage and digital adoption
-- 🏢 **HRMS Market Analysis** (Excel, SQL, Power BI): competitive analysis of HRMS/HCM companies, categories and pricing
-- 📱 **Mobile Accessories Demand Analysis** (Excel, Power BI): product demand, shop-level sales and profitability
-- 🏨 **Hotel Management Analytics** (Python, SQL, Power BI): data cleaning, analysis and dashboards
+## 💼 Experience
 
-</details>
+- **Junior Data Analyst — iLogitek Business Solutions, Bengaluru** (Aug 2026 – Present)
+  100,000+ records analysed, 50+ dashboards, 50+ data-quality issues identified and resolved.
+- **Data Analyst Intern — Infotact Solutions, Bengaluru** (Apr 2026 – Jun 2026)
+  Analysed and cleaned 50,000+ records; resolved null and duplicate values.
+- **Data Analytics Training — Entri, Hyderabad** (Sep 2025 – Feb 2026)
+
+## 🎓 Education
+
+**B.Tech, Electronics & Communication Engineering** — ACE Engineering College, Hyderabad (2025) · CGPA **7.95/10**
 
 ---
 
@@ -92,9 +99,10 @@ I'm a **Data Analyst at iLogitek Business Solutions, Bengaluru**. I turn raw dat
 
 ### 🤝 Let's Connect
 
-Open to data and analytics opportunities and collaborations.
+Open to Data Analyst opportunities and collaborations.
 
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ambati-jagan2002/)
+[![Portfolio](https://img.shields.io/badge/View_Portfolio-302b63?style=for-the-badge&logo=netlify&logoColor=36BCF7)](https://bucolic-bavarois-e06cf7.netlify.app)
 
 *"Turning data into insights, one dashboard at a time."*
 
