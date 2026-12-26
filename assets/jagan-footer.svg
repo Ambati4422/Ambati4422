@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Turning data into insights">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10070C"/>
+      <stop offset="55%" stop-color="#451126"/>
+      <stop offset="100%" stop-color="#701A3D"/>
+    </linearGradient>
+    <linearGradient id="footLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#701A3D"/>
+      <stop offset="50%" stop-color="#E5B5C7"/>
+      <stop offset="100%" stop-color="#701A3D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="120" fill="url(#footGrad)"/>
+  <path d="M0 34 C 200 10, 400 58, 600 34 S 1000 10, 1200 34" fill="none" stroke="url(#footLine)" stroke-width="2.5" stroke-dasharray="1300" stroke-dashoffset="1300">
+    <animate attributeName="stroke-dashoffset" from="1300" to="0" dur="3s" fill="freeze"/>
+  </path>
+  <text x="600" y="82" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" fill="#F8F0F3">Turning data into insights, one dashboard at a time.</text>
+</svg>
