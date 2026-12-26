@@ -1,112 +1,99 @@
 <div align="center">
 
-<img src="assets/jagan-hero.svg" alt="Jagan Ambati — Data Analyst" width="100%" />
+<img src="assets/hero.svg" alt="Jagan Ambati — Data Analyst" width="100%" />
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-701A3D?style=for-the-badge&logo=linkedin&logoColor=F8F0F3)](https://www.linkedin.com/in/ambati-jagan2002/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-451126?style=for-the-badge&logo=netlify&logoColor=E5B5C7)](https://bucolic-bavarois-e06cf7.netlify.app)
-[![Email](https://img.shields.io/badge/Email-190B12?style=for-the-badge&logo=gmail&logoColor=E5B5C7)](mailto:ambatijaganreddyj@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=Ambati4422&label=Profile%20Views&color=701A3D&style=for-the-badge)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-FF2E63?style=for-the-badge&logo=netlify&logoColor=white)](https://bucolic-bavarois-e06cf7.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-57122E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ambati-jagan2002/)
+[![Email](https://img.shields.io/badge/EMAIL-2E0817?style=for-the-badge&logo=gmail&logoColor=F2A7BB)](mailto:ambatijaganreddyj@gmail.com)
 
 </div>
 
 ---
 
-## About
+### 01 · ABOUT
 
-I'm **Jagan Ambati**, a **Junior Data Analyst at iLogitek Business Solutions, Bengaluru**. I turn raw business data into clean, reliable dashboards and decisions — from data cleaning and SQL analysis to Power BI storytelling for stakeholders.
+## Hello, I'm Jagan.
 
-> **150,000+ records analysed · 50+ dashboards built · 50+ data-quality issues resolved**
+I'm a **Junior Data Analyst at iLogitek Business Solutions, Bengaluru**. I turn raw business data into clean, reliable dashboards and decisions — from data cleaning and SQL analysis to Power BI storytelling for stakeholders.
 
-- **Focus:** Dashboards, KPI reporting, data cleaning, business insights
-- **Strengths:** Data validation, data modeling, stakeholder-ready reporting
-- **Currently learning:** Advanced DAX, Advanced SQL, BigQuery
-- **Open to:** Data Analyst opportunities
-
----
-
-## Highlights
-
-| | |
-|---|---|
-| 📊 **150,000+ records** | Analysed across iLogitek (100,000+) and Infotact Solutions internship (50,000+) |
-| 🖥️ **50+ dashboards** | Built in Power BI, Tableau, and Excel for business reporting |
-| 🧹 **50+ data-quality issues** | Identified and resolved — nulls, duplicates, and validation errors |
-| 🛒 **₹11.37 Cr analysed** | Retail profitability project with 17.52% margin, cross-verified in 4 tools |
+**Focus:** Dashboards · KPI reporting · Data cleaning · Business insights
+**Currently learning:** Advanced DAX · Advanced SQL · BigQuery
+**Open to:** Data Analyst opportunities
 
 ---
 
-## Selected Projects
+<img src="assets/proof.svg" alt="Proof, on the record — 150,000+ records, 50+ dashboards" width="100%" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
+---
 
-### 🛒 Retail Business Performance
-**Problem:** Sales growing, profit leaking — where, and why?
-**Found:** ₹11.37 Cr sales, 17.52% margin across 10,000 orders. Margin collapses from 27.92% to −15.97% as discounts rise; cap routine discounts at 20%.
+### 03 · SELECTED WORK
 
-`Excel` · `MySQL` · `Python` · `Power BI`
+## Products, not assignments.
 
-**[View Project →](https://github.com/Ambati4422/Retail-Business-Performance-Analysis)**
+<img src="assets/project-retail.svg" alt="Retail Business Performance" width="100%" />
 
-</td>
-<td width="50%" valign="top">
+<div align="center">
 
-### ✈️ Airline Route Profitability
-**Problem:** Which routes actually make money?
-**Built:** 5-page Power BI dashboard covering revenue, operating cost, load factor, and route-level profit/loss, with a Business Requirements Document.
+[![View Retail Project](https://img.shields.io/badge/VIEW_PROJECT-FF2E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ambati4422/Retail-Business-Performance-Analysis)
 
-`Power BI` · `DAX` · `Python` · `BRD`
+</div>
 
-**[View Project →](https://github.com/Ambati4422/Airline-Route-Profitability-Analysis-Dashboard)**
+<img src="assets/project-airline.svg" alt="Airline Route Profitability" width="100%" />
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### 🏠 Airbnb Insights
-**Problem:** How do pricing, property type, and hosts shape the market?
-**Found:** Across ~48,900 listings, Manhattan & Brooklyn dominate; entire homes command the highest prices.
+[![View Airline Project](https://img.shields.io/badge/VIEW_PROJECT-FF2E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ambati4422/Airline-Route-Profitability-Analysis-Dashboard)
 
-`Power BI` · `DAX` · `Data Modeling`
+</div>
 
-**[View Project →](https://github.com/Ambati4422/Airbnb-Insights-By-Power-BI-Dashboard)**
+<img src="assets/project-airbnb.svg" alt="Airbnb Insights" width="100%" />
 
-</td>
-<td width="50%" valign="top">
+<div align="center">
 
-### 💼 HR Analytics Dashboard
-**Problem:** Why do employees leave, and who is at risk?
-**Found:** Attrition concentrated at age 26–35 across ~1,400 employees; income and job satisfaction drive retention. Includes a live demo video.
+[![View Airbnb Project](https://img.shields.io/badge/VIEW_PROJECT-FF2E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ambati4422/Airbnb-Insights-By-Power-BI-Dashboard)
 
-`Power BI` · `DAX` · `HR Analytics`
+</div>
 
-**[View Project →](https://github.com/Ambati4422/-HR-Analytics-Dashboard-Power-BI-Project)**
+<img src="assets/project-hr.svg" alt="HR Analytics Dashboard" width="100%" />
 
-</td>
-</tr>
-</table>
+<div align="center">
+
+[![View HR Project](https://img.shields.io/badge/VIEW_PROJECT-FF2E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ambati4422/-HR-Analytics-Dashboard-Power-BI-Project)
+
+</div>
 
 **More:** [Zepto SQL Data Analysis](https://github.com/Ambati4422/Zepto-SQL-Data-Analysis-Project) — 15+ real business questions solved in MySQL with indexing and window functions.
 
 ---
 
-## Skills
-
-| Category | Technologies |
-|---|---|
-| **Query & Programming** | SQL, MySQL, BigQuery, Python (Pandas, NumPy) |
-| **Business Intelligence** | Power BI (DAX, Power Query), Tableau |
-| **Spreadsheets** | Excel, Google Sheets |
-| **Analysis & Documentation** | Statistics, BRD & FRD, KPI Reporting, Data Validation |
-| **Tools** | VS Code, Git, GitHub |
+<img src="assets/toolset.svg" alt="The tools I reach for" width="100%" />
 
 ---
 
-## Experience & Education
+### 05 · COMMIT LOG
+
+## A year of building.
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/FF2E63/Ambati4422" alt="GitHub contribution heatmap" width="100%" />
+
+<br><br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=Ambati4422&show_icons=true&theme=tokyonight&hide_border=true&bg_color=2E0817&title_color=F2A7BB&icon_color=FF2E63&text_color=FFF5F7" alt="GitHub statistics" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ambati4422&layout=compact&theme=tokyonight&hide_border=true&bg_color=2E0817&title_color=F2A7BB&text_color=FFF5F7" alt="Most used languages" height="165" />
+
+<br>
+
+<img src="https://streak-stats.demolab.com/?user=Ambati4422&theme=tokyonight&hide_border=true&background=2E0817&ring=FF2E63&fire=FF2E63&currStreakLabel=F2A7BB" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+### Experience & Education
 
 | Role | Organisation | Period |
 |---|---|---|
@@ -117,38 +104,12 @@ I'm **Jagan Ambati**, a **Junior Data Analyst at iLogitek Business Solutions, Be
 
 ---
 
-## Contribution Heatmap
+<img src="assets/connect.svg" alt="Let's build something worth explaining" width="100%" />
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/701A3D/Ambati4422" alt="GitHub contribution heatmap" width="100%" />
-
-</div>
-
-## GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Ambati4422&show_icons=true&theme=tokyonight&hide_border=true&bg_color=190B12&title_color=E5B5C7&icon_color=C77B9B&text_color=F8F0F3" alt="GitHub statistics" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ambati4422&layout=compact&theme=tokyonight&hide_border=true&bg_color=190B12&title_color=E5B5C7&text_color=F8F0F3" alt="Most used languages" height="165" />
-
-<br>
-
-<img src="https://streak-stats.demolab.com/?user=Ambati4422&theme=tokyonight&hide_border=true&background=190B12&ring=C77B9B&fire=E5B5C7&currStreakLabel=E5B5C7" alt="GitHub contribution streak" />
-
-</div>
-
----
-
-<div align="center">
-
-### Let's Connect
-
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-701A3D?style=for-the-badge&logo=linkedin&logoColor=F8F0F3)](https://www.linkedin.com/in/ambati-jagan2002/)
-[![View Portfolio](https://img.shields.io/badge/View_Portfolio-451126?style=for-the-badge&logo=netlify&logoColor=E5B5C7)](https://bucolic-bavarois-e06cf7.netlify.app)
-
-<br>
-
-<img src="assets/jagan-footer.svg" alt="Turning data into insights, one dashboard at a time" width="100%" />
+[![Connect on LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-FF2E63?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ambati-jagan2002/)
+[![View Portfolio](https://img.shields.io/badge/VIEW_PORTFOLIO-57122E?style=for-the-badge&logo=netlify&logoColor=white)](https://bucolic-bavarois-e06cf7.netlify.app)
+[![Email](https://img.shields.io/badge/EMAIL-2E0817?style=for-the-badge&logo=gmail&logoColor=F2A7BB)](mailto:ambatijaganreddyj@gmail.com)
 
 </div>
