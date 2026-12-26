@@ -24,10 +24,9 @@
 <img src="assets/commit-heading.svg" alt="A year of building" width="100%" />
 <img src="https://ghchart.rshah.org/FF2E63/Ambati4422" alt="GitHub contribution heatmap" width="100%" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ambati4422&show_icons=true&theme=tokyonight&hide_border=true&bg_color=2E0817&title_color=F2A7BB&icon_color=FF2E63&text_color=FFF5F7" alt="GitHub statistics" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ambati4422&layout=compact&theme=tokyonight&hide_border=true&bg_color=2E0817&title_color=F2A7BB&text_color=FFF5F7" alt="Most used languages" height="165" />
-
-<img src="https://streak-stats.demolab.com/?user=Ambati4422&theme=tokyonight&hide_border=true&background=2E0817&ring=FF2E63&fire=FF2E63&currStreakLabel=F2A7BB" alt="GitHub contribution streak" />
+<img src="assets/stats.svg" alt="GitHub statistics" width="100%" />
+<img src="assets/languages.svg" alt="Most used languages and tools" width="100%" />
+<img src="assets/popular.svg" alt="Popular repositories" width="100%" />
 
 <img src="assets/experience.svg" alt="Experience and education" width="100%" />
 <img src="assets/connect.svg" alt="Let's build something worth explaining" width="100%" />
