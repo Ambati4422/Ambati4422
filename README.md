@@ -22,7 +22,7 @@
 
 <img src="assets/toolset.svg" alt="The tools I reach for" width="100%" />
 <img src="assets/commit-heading.svg" alt="A year of building" width="100%" />
-<img src="https://ghchart.rshah.org/FF2E63/Ambati4422" alt="GitHub contribution heatmap" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ambati4422&bg_color=2E0817&color=F2A7BB&line=FF2E63&point=FFF5F7&area=true&area_color=701A3D&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity" width="100%" />
 
 <img src="assets/stats.svg" alt="GitHub statistics" width="100%" />
 <img src="assets/languages.svg" alt="Most used languages and tools" width="100%" />
