@@ -1,6 +1,11 @@
 <div align="center">
 
 <img src="assets/hero.svg" alt="Jagan Ambati — Data Analyst" width="100%" />
+<img src="assets/summary.svg" alt="Professional summary" width="100%" />
+[![WhatsApp](https://img.shields.io/badge/WHATSAPP_ME-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919032763795)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-123B6D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ambati-jagan2002/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-F5C518?style=for-the-badge&logo=netlify&logoColor=071426)](https://bucolic-bavarois-e06cf7.netlify.app)
+
 <img src="assets/about.svg" alt="Hello, I'm Jagan" width="100%" />
 <img src="assets/proof.svg" alt="Proof, on the record" width="100%" />
 <img src="assets/work-heading.svg" alt="Products, not assignments" width="100%" />
