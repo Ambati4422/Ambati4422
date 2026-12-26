@@ -6,6 +6,7 @@
 <a href="https://wa.me/919032763795"><img src="https://img.shields.io/badge/WHATSAPP_ME-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 <a href="https://www.linkedin.com/in/ambati-jagan2002/"><img src="https://img.shields.io/badge/LINKEDIN-123B6D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://bucolic-bavarois-e06cf7.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-F5C518?style=for-the-badge&logo=netlify&logoColor=071426" alt="Portfolio" /></a>
+<a href="mailto:ambatijaganreddyj@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-0B1F3A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <img src="assets/about.svg" alt="Hello, I'm Jagan" width="100%" />
 <img src="assets/proof.svg" alt="Proof, on the record" width="100%" />
