@@ -51,7 +51,7 @@
 <rect x="234" y="472" width="146" height="42" rx="9" fill="#123B6D" stroke="#F5C518" stroke-opacity=".6"/><text x="258" y="499" fill="#FFFFFF">LINKEDIN</text>
 <rect x="394" y="472" width="156" height="42" rx="9" fill="#25D366"/><text x="416" y="499" fill="#FFFFFF">WHATSAPP</text><rect x="564" y="472" width="116" height="42" rx="9" fill="#0B1F3A" stroke="#BFDBFE" stroke-opacity=".5"/><text x="594" y="499" fill="#BFDBFE">EMAIL</text>
 </g>
-<rect x="52" y="538.0" width="700" height="42" rx="21" fill="#F5C518" opacity=".16" stroke="#F5C518" stroke-opacity=".75"/><text x="72" y="566" font-family="Verdana, Geneva, sans-serif" font-size="16" font-weight="700" letter-spacing="1" fill="#FFFFFF">B.TECH ECE  •  ACE ENGINEERING COLLEGE  •  </text><text x="595" y="566" font-family="Verdana, Geneva, sans-serif" font-size="19" font-weight="700" fill="#F5C518">CGPA 7.95/10</text>
+<rect x="52" y="538.0" width="680" height="42" rx="21" fill="#F5C518" opacity=".16" stroke="#F5C518" stroke-opacity=".75"/><text x="72" y="566" font-family="Verdana, Geneva, sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#FFFFFF">B.TECH ECE  •  ACE ENGINEERING COLLEGE  •  </text><text x="575" y="566" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" fill="#F5C518">CGPA 7.95/10</text>
 
 <!-- 3D rotating rings around photo -->
 <g fill="none">
