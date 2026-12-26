@@ -1,92 +1,66 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0B1D3A,55:123B7A,100:F5C518&text=JAGAN%20AMBATI&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DATA%20ANALYST%20%7C%20SQL%20%E2%80%A2%20PYTHON%20%E2%80%A2%20POWER%20BI%20%E2%80%A2%20TABLEAU&descAlignY=58&descSize=19&descColor=ffffff" width="100%" />
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=800&color=F5C518&center=true&vCenter=true&width=850&height=48&lines=Turning+raw+data+into+business+decisions+%F0%9F%93%8A;150%2C000%2B+records+analysed+%7C+50%2B+dashboards+built;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau+%7C+Excel;Open+to+Data+Analyst+opportunities+%F0%9F%9A%80" alt="Typing animation" />
+<img src="assets/jagan-hero.svg" alt="Jagan Ambati — Data Analyst" width="100%" />
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ambati-jagan2002/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View_Live-F5C518?style=for-the-badge&logo=netlify&logoColor=black)](https://bucolic-bavarois-e06cf7.netlify.app)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ambatijaganreddyj@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=Ambati4422&label=Profile%20Views&color=F5C518&style=for-the-badge)
-
-<br><br>
-
-![Records](https://img.shields.io/badge/Records_Analysed-150%2C000%2B-123B7A?style=for-the-badge)
-![Dashboards](https://img.shields.io/badge/Dashboards_Built-50%2B-F5C518?style=for-the-badge&logoColor=black)
-![Data Quality](https://img.shields.io/badge/Data_Quality_Issues_Fixed-50%2B-00B894?style=for-the-badge)
-![Projects](https://img.shields.io/badge/Flagship_Projects-4-E84393?style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-701A3D?style=for-the-badge&logo=linkedin&logoColor=F8F0F3)](https://www.linkedin.com/in/ambati-jagan2002/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-451126?style=for-the-badge&logo=netlify&logoColor=E5B5C7)](https://bucolic-bavarois-e06cf7.netlify.app)
+[![Email](https://img.shields.io/badge/Email-190B12?style=for-the-badge&logo=gmail&logoColor=E5B5C7)](mailto:ambatijaganreddyj@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=Ambati4422&label=Profile%20Views&color=701A3D&style=for-the-badge)
 
 </div>
 
 ---
 
-## 👋 About Me
+## About
 
-> **Junior Data Analyst at iLogitek Business Solutions, Bengaluru** — I build dashboards and analysis that help teams decide faster and smarter.
+I'm **Jagan Ambati**, a **Junior Data Analyst at iLogitek Business Solutions, Bengaluru**. I turn raw business data into clean, reliable dashboards and decisions — from data cleaning and SQL analysis to Power BI storytelling for stakeholders.
 
-- 🔍 **What I do:** Data cleaning → SQL/Python analysis → Power BI/Tableau dashboards → business insights
-- 💪 **Strengths:** Data validation, data modeling, KPI reporting, stakeholder-ready storytelling
-- 🌱 **Currently learning:** Advanced DAX, Advanced SQL, BigQuery
-- 📍 **Location:** Bengaluru, India
-- 🎯 **Goal:** Data Analyst roles where data drives real business decisions
+> **150,000+ records analysed · 50+ dashboards built · 50+ data-quality issues resolved**
 
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=py,mysql,postgres,vscode,git,github&theme=dark" alt="Skill icons" />
-
-</div>
-
-**Also:** Statistics · DAX · Power Query · BRD & FRD Documentation
+- **Focus:** Dashboards, KPI reporting, data cleaning, business insights
+- **Strengths:** Data validation, data modeling, stakeholder-ready reporting
+- **Currently learning:** Advanced DAX, Advanced SQL, BigQuery
+- **Open to:** Data Analyst opportunities
 
 ---
 
-## 🚀 Featured Projects
+## Highlights
+
+| | |
+|---|---|
+| 📊 **150,000+ records** | Analysed across iLogitek (100,000+) and Infotact Solutions internship (50,000+) |
+| 🖥️ **50+ dashboards** | Built in Power BI, Tableau, and Excel for business reporting |
+| 🧹 **50+ data-quality issues** | Identified and resolved — nulls, duplicates, and validation errors |
+| 🛒 **₹11.37 Cr analysed** | Retail profitability project with 17.52% margin, cross-verified in 4 tools |
+
+---
+
+## Selected Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🛒 Retail Business Performance
-**₹11.37 Cr sales · 17.52% margin · 10,000 orders**
+**Problem:** Sales growing, profit leaking — where, and why?
+**Found:** ₹11.37 Cr sales, 17.52% margin across 10,000 orders. Margin collapses from 27.92% to −15.97% as discounts rise; cap routine discounts at 20%.
 
-Found the #1 profit leak: margin collapses from **27.92% → −15.97%** as discounts rise. Recommendation: cap discounts at 20%.
+`Excel` · `MySQL` · `Python` · `Power BI`
 
-`Excel` `MySQL` `Python` `Power BI`
-
-**[👉 View Project](https://github.com/Ambati4422/Retail-Business-Performance-Analysis)**
+**[View Project →](https://github.com/Ambati4422/Retail-Business-Performance-Analysis)**
 
 </td>
 <td width="50%" valign="top">
 
 ### ✈️ Airline Route Profitability
-**5-page Power BI dashboard · Route-level profit & loss**
+**Problem:** Which routes actually make money?
+**Built:** 5-page Power BI dashboard covering revenue, operating cost, load factor, and route-level profit/loss, with a Business Requirements Document.
 
-Which routes make money, which lose money, and why — revenue, operating cost, and load factor by route.
+`Power BI` · `DAX` · `Python` · `BRD`
 
-`Power BI` `DAX` `Python` `BRD`
-
-**[👉 View Project](https://github.com/Ambati4422/Airline-Route-Profitability-Analysis-Dashboard)**
+**[View Project →](https://github.com/Ambati4422/Airline-Route-Profitability-Analysis-Dashboard)**
 
 </td>
 </tr>
@@ -94,80 +68,73 @@ Which routes make money, which lose money, and why — revenue, operating cost, 
 <td width="50%" valign="top">
 
 ### 🏠 Airbnb Insights
-**~48,900 listings · Pricing & host analysis**
+**Problem:** How do pricing, property type, and hosts shape the market?
+**Found:** Across ~48,900 listings, Manhattan & Brooklyn dominate; entire homes command the highest prices.
 
-Manhattan & Brooklyn dominate the market; entire homes command the highest prices.
+`Power BI` · `DAX` · `Data Modeling`
 
-`Power BI` `DAX` `Data Modeling`
-
-**[👉 View Project](https://github.com/Ambati4422/Airbnb-Insights-By-Power-BI-Dashboard)**
+**[View Project →](https://github.com/Ambati4422/Airbnb-Insights-By-Power-BI-Dashboard)**
 
 </td>
 <td width="50%" valign="top">
 
 ### 💼 HR Analytics Dashboard
-**~1,400 employees · Attrition & retention**
+**Problem:** Why do employees leave, and who is at risk?
+**Found:** Attrition concentrated at age 26–35 across ~1,400 employees; income and job satisfaction drive retention. Includes a live demo video.
 
-Attrition is concentrated at age **26–35**; income and job satisfaction drive retention. Includes live demo video 🎥
+`Power BI` · `DAX` · `HR Analytics`
 
-`Power BI` `DAX` `HR Analytics`
-
-**[👉 View Project](https://github.com/Ambati4422/-HR-Analytics-Dashboard-Power-BI-Project)**
+**[View Project →](https://github.com/Ambati4422/-HR-Analytics-Dashboard-Power-BI-Project)**
 
 </td>
 </tr>
 </table>
 
+**More:** [Zepto SQL Data Analysis](https://github.com/Ambati4422/Zepto-SQL-Data-Analysis-Project) — 15+ real business questions solved in MySQL with indexing and window functions.
+
+---
+
+## Skills
+
+| Category | Technologies |
+|---|---|
+| **Query & Programming** | SQL, MySQL, BigQuery, Python (Pandas, NumPy) |
+| **Business Intelligence** | Power BI (DAX, Power Query), Tableau |
+| **Spreadsheets** | Excel, Google Sheets |
+| **Analysis & Documentation** | Statistics, BRD & FRD, KPI Reporting, Data Validation |
+| **Tools** | VS Code, Git, GitHub |
+
+---
+
+## Experience & Education
+
+| Role | Organisation | Period |
+|---|---|---|
+| **Junior Data Analyst** | iLogitek Business Solutions, Bengaluru | Aug 2026 – Present |
+| **Data Analyst Intern** | Infotact Solutions, Bengaluru | Apr – Jun 2026 |
+| **Data Analytics Training** | Entri, Hyderabad | Sep 2025 – Feb 2026 |
+| **B.Tech, ECE** (CGPA 7.95/10) | ACE Engineering College, Hyderabad | 2025 |
+
+---
+
+## Contribution Heatmap
+
 <div align="center">
 
-**➕ More:** [Zepto SQL Analysis — 15+ business questions in MySQL](https://github.com/Ambati4422/Zepto-SQL-Data-Analysis-Project)
+<img src="https://ghchart.rshah.org/701A3D/Ambati4422" alt="GitHub contribution heatmap" width="100%" />
 
 </div>
 
----
-
-## 🔄 My Analytics Workflow
+## GitHub Statistics
 
 <div align="center">
 
-![Collect](https://img.shields.io/badge/01-Collect-0B1D3A?style=for-the-badge&labelColor=F5C518)
-![Clean](https://img.shields.io/badge/02-Clean-0B1D3A?style=for-the-badge&labelColor=00B894)
-![Transform](https://img.shields.io/badge/03-Transform-0B1D3A?style=for-the-badge&labelColor=0984E3)
-![SQL](https://img.shields.io/badge/04-SQL_Analysis-0B1D3A?style=for-the-badge&labelColor=6C5CE7)
-![Model](https://img.shields.io/badge/05-Model-0B1D3A?style=for-the-badge&labelColor=E84393)
-![DAX](https://img.shields.io/badge/06-DAX_%26_KPIs-0B1D3A?style=for-the-badge&labelColor=E17055)
-![Dashboard](https://img.shields.io/badge/07-Dashboard-0B1D3A?style=for-the-badge&labelColor=00CEC9)
-![Insights](https://img.shields.io/badge/08-Insights-F5C518?style=for-the-badge&labelColor=0B1D3A)
-
-</div>
-
----
-
-## 💼 Experience
-
-| Role | Company | Period | Impact |
-|---|---|---|---|
-| **Junior Data Analyst** | iLogitek Business Solutions, Bengaluru | Aug 2026 – Present | 100,000+ records · 50+ dashboards · 50+ data-quality issues fixed |
-| **Data Analyst Intern** | Infotact Solutions, Bengaluru | Apr – Jun 2026 | Cleaned 50,000+ records; resolved nulls & duplicates |
-| **Data Analytics Training** | Entri, Hyderabad | Sep 2025 – Feb 2026 | SQL, Python, Power BI, Excel, Statistics |
-
-## 🎓 Education
-
-**B.Tech — Electronics & Communication Engineering**
-ACE Engineering College, Hyderabad (2025) · CGPA **7.95/10**
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Ambati4422&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1D3A&title_color=F5C518&icon_color=F5C518&text_color=ffffff" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ambati4422&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1D3A&title_color=F5C518&text_color=ffffff" alt="Top languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=Ambati4422&show_icons=true&theme=tokyonight&hide_border=true&bg_color=190B12&title_color=E5B5C7&icon_color=C77B9B&text_color=F8F0F3" alt="GitHub statistics" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ambati4422&layout=compact&theme=tokyonight&hide_border=true&bg_color=190B12&title_color=E5B5C7&text_color=F8F0F3" alt="Most used languages" height="165" />
 
 <br>
 
-<img src="https://streak-stats.demolab.com/?user=Ambati4422&theme=tokyonight&hide_border=true&background=0B1D3A&ring=F5C518&fire=F5C518&currStreakLabel=F5C518" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=Ambati4422&theme=tokyonight&hide_border=true&background=190B12&ring=C77B9B&fire=E5B5C7&currStreakLabel=E5B5C7" alt="GitHub contribution streak" />
 
 </div>
 
@@ -175,15 +142,13 @@ ACE Engineering College, Hyderabad (2025) · CGPA **7.95/10**
 
 <div align="center">
 
-### 🤝 Let's Connect
+### Let's Connect
 
-**Open to Data Analyst opportunities and collaborations.**
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-701A3D?style=for-the-badge&logo=linkedin&logoColor=F8F0F3)](https://www.linkedin.com/in/ambati-jagan2002/)
+[![View Portfolio](https://img.shields.io/badge/View_Portfolio-451126?style=for-the-badge&logo=netlify&logoColor=E5B5C7)](https://bucolic-bavarois-e06cf7.netlify.app)
 
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ambati-jagan2002/)
-[![View Portfolio](https://img.shields.io/badge/View_Portfolio-F5C518?style=for-the-badge&logo=netlify&logoColor=black)](https://bucolic-bavarois-e06cf7.netlify.app)
+<br>
 
-### *"Turning data into insights, one dashboard at a time."* 📊
+<img src="assets/jagan-footer.svg" alt="Turning data into insights, one dashboard at a time" width="100%" />
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:F5C518,55:123B7A,100:0B1D3A&section=footer" width="100%" />
