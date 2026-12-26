@@ -33,8 +33,7 @@
 <text x="60" y="54" font-family="Verdana, Geneva, sans-serif" font-size="14" letter-spacing="3" fill="#F2A7BB">&lt; JAGAN  •  DATA  •  INSIGHTS &gt;</text>
 <text x="742" y="54" font-family="Verdana, Geneva, sans-serif" font-size="13" letter-spacing="2" fill="#D8A7B8">ABOUT   WORK   TOOLSET   CONNECT</text>
 
-<g opacity="0">
-<animate attributeName="opacity" from="0" to="1" dur="1.1s" begin=".2s" fill="freeze"/>
+<g opacity="1">
 <animateTransform attributeName="transform" type="translate" from="-46 0" to="0 0" dur="1.1s" begin=".2s" fill="freeze"/>
 <text x="58" y="176" font-family="Georgia, 'Times New Roman', serif" font-size="104" font-weight="700" fill="url(#nameGrad)" filter="url(#shadow)">Jagan</text>
 <text x="58" y="282" font-family="Georgia, 'Times New Roman', serif" font-size="104" font-weight="700" fill="#FFF5F7" filter="url(#shadow)">Ambati.</text>
