@@ -49,7 +49,7 @@
 <g font-family="Verdana, Geneva, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
 <rect x="60" y="472" width="160" height="42" rx="9" fill="#F5C518" filter="url(#shadow)"/><text x="84" y="499" fill="#071426">PORTFOLIO</text>
 <rect x="234" y="472" width="146" height="42" rx="9" fill="#123B6D" stroke="#F5C518" stroke-opacity=".6"/><text x="258" y="499" fill="#FFFFFF">LINKEDIN</text>
-<rect x="394" y="472" width="156" height="42" rx="9" fill="#25D366"/><text x="416" y="499" fill="#FFFFFF">WHATSAPP</text>
+<rect x="394" y="472" width="156" height="42" rx="9" fill="#25D366"/><text x="416" y="499" fill="#FFFFFF">WHATSAPP</text><rect x="564" y="472" width="116" height="42" rx="9" fill="#0B1F3A" stroke="#BFDBFE" stroke-opacity=".5"/><text x="594" y="499" fill="#BFDBFE">EMAIL</text>
 </g>
 <text x="60" y="566" font-family="Verdana, Geneva, sans-serif" font-size="13" letter-spacing="1" fill="#A8C3E8">B.TECH ECE  •  ACE ENGINEERING COLLEGE  •  CGPA 7.95</text>
 
