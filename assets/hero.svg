@@ -43,8 +43,8 @@
 <animate attributeName="width" from="24" to="220" dur="1.8s" begin=".7s" fill="freeze"/>
 </rect>
 <text x="60" y="356" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#BFDBFE">DATA ANALYST  •  BUSINESS INTELLIGENCE</text>
-<text x="60" y="400" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="#FFFFFF">“I don’t just analyse data — I find the profit leaks</text>
-<text x="60" y="436" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="#FFFFFF">and the decisions hiding inside it.”</text>
+<text x="60" y="400" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="#FFFFFF">“Numbers don’t lie — I turn them into decisions</text>
+<text x="60" y="436" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="#FFFFFF">that protect profit and grow the business.”</text>
 
 <g font-family="Verdana, Geneva, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
 <rect x="60" y="472" width="160" height="42" rx="9" fill="#F5C518" filter="url(#shadow)"/><text x="84" y="499" fill="#071426">PORTFOLIO</text>
