@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Jagan Ambati — Data Analyst">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10070C"/>
+      <stop offset="45%" stop-color="#190B12"/>
+      <stop offset="78%" stop-color="#451126"/>
+      <stop offset="100%" stop-color="#701A3D"/>
+    </linearGradient>
+    <linearGradient id="lightGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C77B9B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E5B5C7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C77B9B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#701A3D"/>
+      <stop offset="55%" stop-color="#C77B9B"/>
+      <stop offset="100%" stop-color="#E5B5C7"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#E5B5C7" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bgGrad)"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+
+  <!-- moving light -->
+  <rect x="-400" y="0" width="420" height="360" fill="url(#lightGrad)">
+    <animate attributeName="x" from="-420" to="1220" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- orbital geometry -->
+  <g fill="none" stroke="#C77B9B" stroke-opacity="0.35">
+    <circle cx="1010" cy="110" r="72"/>
+    <circle cx="1010" cy="110" r="112" stroke-opacity="0.18"/>
+    <ellipse cx="1010" cy="110" rx="150" ry="52" stroke-opacity="0.22" transform="rotate(-18 1010 110)"/>
+  </g>
+  <circle cx="1010" cy="110" r="7" fill="#E5B5C7" filter="url(#glow)">
+    <animate attributeName="r" values="6;9;6" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1082" cy="110" r="4" fill="#C77B9B">
+    <animateMotion dur="9s" repeatCount="indefinite" path="M0,0 m-72,0 a72,72 0 1,0 144,0 a72,72 0 1,0 -144,0"/>
+  </circle>
+
+  <!-- data path -->
+  <path d="M70 292 C 240 250, 330 306, 480 262 S 760 196, 900 224 S 1080 176, 1140 150" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-dasharray="1400" stroke-dashoffset="1400" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" from="1400" to="0" dur="3.2s" fill="freeze"/>
+  </path>
+  <g fill="#E5B5C7">
+    <circle cx="240" cy="270" r="4"/><circle cx="480" cy="262" r="4"/>
+    <circle cx="720" cy="222" r="4"/><circle cx="900" cy="224" r="4"/>
+    <circle cx="1080" cy="176" r="5"/>
+  </g>
+
+  <!-- text -->
+  <text x="80" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="6" fill="#C77B9B">DATA ANALYST • BUSINESS INTELLIGENCE</text>
+  <text x="76" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" letter-spacing="3" fill="#F8F0F3">JAGAN AMBATI</text>
+  <rect x="80" y="192" width="340" height="4" rx="2" fill="url(#lineGrad)" filter="url(#glow)">
+    <animate attributeName="width" from="40" to="340" dur="1.8s" fill="freeze"/>
+  </rect>
+  <text x="80" y="238" font-family="Verdana, Geneva, sans-serif" font-size="23" fill="#E5B5C7">SQL • Python • Power BI • Tableau • Excel</text>
+  <text x="80" y="272" font-family="Verdana, Geneva, sans-serif" font-size="18" fill="#F8F0F3" opacity="0.85">150,000+ records analysed · 50+ dashboards built</text>
+</svg>
